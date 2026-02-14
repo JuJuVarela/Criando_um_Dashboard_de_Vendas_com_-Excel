@@ -30,7 +30,7 @@ Localizados no menu lateral esquerdo, permitem filtrar todo o painel por:
 * **Periodicidade:** Opções de *Annual*, *Monthly* e *Quarterly*.
 
 ### B. Cartões de Métricas (KPIs)
-Cards superiores que mostram o faturamento Total, Mensal e Quadrimestral acumulado no período de 2024:
+Cards superiores que mostram o faturamento Total, acumulado no período de 2024:
 * **Total EA Play Season Pass:** Exibindo o valor **.
 * **Total Minecraft Season Pass:** Exibindo o valor **.
 * *Destaque:* Uso de ícones (logos) para facilitar a leitura rápida.
